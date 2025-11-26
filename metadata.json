@@ -1,0 +1,5 @@
+{
+  "name": "Reels Batch Creator",
+  "description": "Bulk convert vertical 4:5 images into 9:16 video Reels with background blur and audio, including AI-powered caption generation.",
+  "requestFramePermissions": []
+}
